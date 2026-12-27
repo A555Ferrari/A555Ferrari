@@ -6,7 +6,7 @@ Bei mir zuhause läuft ein ausrangierter Laptop rund um die Uhr. Darauf laufen m
 
 Ich baue Sachen, weil mich etwas nervt oder weil ich wissen will, wie es funktioniert. Die Taskleiste hat genervt, also gibt es TaskbarAutoHide. Motoren wollte ich verstehen, also gibt es Kolbenwerk. Meinen KIs wollte ich nicht alles dreimal erklären, also teilen sie sich jetzt [ein Gedächtnis](https://github.com/A555Ferrari/homelab/blob/main/docs/wissensbasis.md).
 
-Nicht alles klappt. Was schiefging, steht [auch hier](https://github.com/A555Ferrari/homelab/blob/main/docs/pannen.md).
+Nicht alles klappt. Was schiefging, woran es lag und wie ich es gelöst habe, steht [hier](https://github.com/A555Ferrari/homelab/blob/main/docs/pannen.md).
 
 **Direkt ausprobieren:** [Kolbenwerk](https://a555ferrari.github.io/kolbenwerk/), [JARVIS-Demo](https://a555ferrari.github.io/jarvis-showcase/demo/) oder [Chess Analyzer](https://a555ferrari.github.io/Chess-Screenshot-Analyser-/)
 
@@ -17,5 +17,3 @@ Nicht alles klappt. Was schiefging, steht [auch hier](https://github.com/A555Fer
 | **PowerShell, Windows** | [TaskbarAutoHide](https://github.com/A555Ferrari/taskbar-autohide) |
 | **JavaScript** | [Kolbenwerk](https://github.com/A555Ferrari/kolbenwerk) |
 | **Daten auswerten, Risiko einschätzen** | [Trading-Bot](https://github.com/A555Ferrari/trading-bot) |
-
-Beim Programmieren arbeite ich mit Claude als Partner. Idee, Tests und Entscheidungen kommen von mir.
