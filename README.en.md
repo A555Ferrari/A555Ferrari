@@ -12,7 +12,7 @@ It usually starts with something that annoys me, or something I want to understa
 
 Not everything works out. What went wrong and how I fixed it is written down [here](https://github.com/A555Ferrari/homelab/blob/main/docs/pannen.en.md).
 
-**Try it right away:** [Homelab Dashboard](https://a555ferrari.github.io/homelab-dashboard-showcase/), [Kolbenwerk](https://a555ferrari.github.io/kolbenwerk/), [JARVIS demo](https://a555ferrari.github.io/jarvis-showcase/demo/) or [Chess Analyzer](https://a555ferrari.github.io/Chess-Screenshot-Analyser-/) (the apps are in German)
+**Try it right away:** [Kolbenwerk](https://a555ferrari.github.io/kolbenwerk/), [JARVIS demo](https://a555ferrari.github.io/jarvis-showcase/demo/) or [Chess Analyzer](https://a555ferrari.github.io/Chess-Screenshot-Analyser-/) (the apps are in German)
 
 ## What I work with
 

@@ -12,7 +12,7 @@ Meistens fängt es damit an, dass mich etwas nervt oder ich wissen will, wie es 
 
 Nicht alles klappt. Was schiefging und wie ich es gelöst habe, steht [hier](https://github.com/A555Ferrari/homelab/blob/main/docs/pannen.md).
 
-**Direkt ausprobieren:** [Homelab-Dashboard](https://a555ferrari.github.io/homelab-dashboard-showcase/), [Kolbenwerk](https://a555ferrari.github.io/kolbenwerk/), [JARVIS-Demo](https://a555ferrari.github.io/jarvis-showcase/demo/) oder [Chess Analyzer](https://a555ferrari.github.io/Chess-Screenshot-Analyser-/)
+**Direkt ausprobieren:** [Kolbenwerk](https://a555ferrari.github.io/kolbenwerk/), [JARVIS-Demo](https://a555ferrari.github.io/jarvis-showcase/demo/) oder [Chess Analyzer](https://a555ferrari.github.io/Chess-Screenshot-Analyser-/)
 
 ## Womit ich arbeite
 
